@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+body {
+  background: #f9fafb;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #84cc16; 
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #65a30d; 
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #84cc16 #f1f1f1;
+}
+
+button{
+  cursor: pointer;
+}
